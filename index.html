@@ -460,7 +460,7 @@ const habitatDescriptions={
  "Grasslands & Open Ground":"Ground-feeding birds and open-country species using lawns, grassy patches, bare soil and low scrub.",
  "Wetlands & Lake Edge":"Water-associated birds using the lake, shoreline, shallow edges and nearby damp ground."
 };
-function habitatGroup(b){const key=String(b.name||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[’‘`]/g,"\\u0027").replace(/[‐‑‒–—−]/g,"-").replace(/\\s+/g," ").trim();for(const [label,names] of Object.entries(habitatGroups)){for(const name of names){const candidate=String(name).normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[’‘`]/g,"\\u0027").replace(/[‐‑‒–—−]/g,"-").replace(/\\s+/g," ").trim();if(candidate===key)return label;}}if(key.includes("red-breasted flycatcher"))return "Bushes of LG Lake Dew";return "Grasslands & Open Ground";}
+function habitatGroup(b){const norm=value=>String(value||"").trim().toLowerCase().replace(/[’‘`]/g,"'").replace(/[‐‑‒–—−]/g,"-").replace(/\s+/g," ");const key=norm(b.name);for(const [label,names] of Object.entries(habitatGroups)){for(const name of names){if(norm(name)===key)return label;}}if(key.includes("red-breasted flycatcher"))return "Bushes of LG Lake Dew";return "Grasslands & Open Ground";}
 birds.forEach(b=>b.zone=habitatGroup(b));
 
 
