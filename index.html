@@ -325,6 +325,7 @@ const habitatDescriptions={
  "Wetlands & Lake Edge":"Water-associated birds using the lake, shoreline, shallow edges and nearby damp ground."
 };
 function habitatGroup(b){for(const [label,names] of Object.entries(habitatGroups))if(names.has(b.name))return label;return "Grasslands & Open Ground";}
+birds.forEach(b=>b.zone=habitatGroup(b));
 
 
 let current=0,slideNo=0,photoCache={};
