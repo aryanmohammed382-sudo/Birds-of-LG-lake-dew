@@ -375,6 +375,124 @@ input:focus,select:focus,textarea:focus{border-color:#5b9b75;box-shadow:0 0 0 3p
  #course .nav{width:100%;flex-wrap:wrap}
 }
 
+
+/* VISUAL FIELD GUIDE REDESIGN — unified high-contrast system */
+:root{--bg:#f2f5ef;--ink:#142b24;--muted:#52675e;--green:#075b43;--green2:#08795a;--line:#d5e1d8;--card:#fff;--pale:#e4f1e9;--gold:#f0c66b;--night:#102d28}
+body{background:radial-gradient(ellipse at 8% 0%,#e5f0e7 0,transparent 35%),#f4f6f1;color:var(--ink);font-size:16px}
+button,input,select,textarea{font:inherit}
+button{transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+button:hover{transform:translateY(-2px)}
+.site-header{background:linear-gradient(118deg,#092f29 0%,#075640 54%,#14805e 100%);min-height:390px;padding:clamp(48px,7vw,88px) max(5vw,22px);position:relative;overflow:hidden}
+.site-header h1{font-size:clamp(44px,7vw,76px);line-height:.98;letter-spacing:-.055em;max-width:780px;color:#fff;text-shadow:0 3px 18px #001e1a55}
+.site-header p{font-size:clamp(17px,2vw,20px);line-height:1.65;max-width:720px;color:#e5f5ec}
+.brand-kicker,.hero-note{letter-spacing:.12em;font-weight:800}
+.hero-primary,.hero-secondary{padding:15px 22px!important;border-radius:999px!important;font-weight:800!important;font-size:15px!important}
+.hero-primary{background:#f4cd75!important;color:#16372b!important;box-shadow:0 8px 22px #001d1740}
+.hero-secondary{background:#ffffff18!important;border:1px solid #ffffff70!important;color:white!important}
+.wrap{max-width:1320px;padding:26px clamp(16px,3vw,40px) 80px}
+.section-tabs{position:sticky;top:12px;z-index:20;width:max-content;max-width:100%;margin:0 auto 28px;padding:8px;border-radius:999px;background:#fffffff2;border:1px solid #dbe6dd;box-shadow:0 10px 32px #123c2818;backdrop-filter:blur(14px)}
+.section-tabs button{border:0!important;border-radius:999px!important;padding:13px 19px!important;font-size:14px!important;font-weight:800!important;color:#43594e!important;background:transparent!important}
+.section-tabs button span{color:#a4b1a8;margin-right:7px}
+.section-tabs button.active{background:#075b43!important;color:white!important;box-shadow:0 5px 15px #075b4333}
+.section-tabs button.active span{color:#f2cf7e}
+.welcome-row{padding:18px 0 26px;gap:30px}
+.welcome-row h2,.tool-intro h2,.identify-intro h2{font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.04em;color:#143b2d}
+.welcome-row p,.tool-intro p,.identify-intro p{font-size:17px;line-height:1.7;color:#52675e}
+.welcome-stats{background:linear-gradient(145deg,#0a503d,#08785a);border:0!important;border-radius:24px;padding:22px 30px!important;color:white;box-shadow:0 12px 30px #0b4c3830}
+.welcome-stats strong{font-size:64px!important;color:#fff}
+.welcome-stats span{color:#e0f1e7;font-weight:700}
+.starter-panel{border:1px solid #d5e2d8!important;border-radius:24px!important;background:linear-gradient(110deg,#fff 0%,#edf5ed 100%)!important;box-shadow:0 12px 30px #143e2b0b;padding:clamp(22px,3vw,34px)!important}
+.starter-copy h3{font-size:25px;color:#173c2d}
+.starter-actions button{border-radius:999px!important;padding:12px 17px!important;background:#0b6348!important;color:white!important;font-weight:750!important}
+.toolbar{grid-template-columns:minmax(220px,1.5fr) minmax(170px,.8fr) minmax(190px,.9fr);gap:12px;top:0;padding:14px 16px!important;border:1px solid #dce6de!important;border-radius:20px;background:#fffffff2!important;box-shadow:0 8px 24px #143c2910}
+.toolbar input,.toolbar select{min-height:50px;border:1px solid #c8d8ce!important;border-radius:14px!important;background:#fff!important;color:#193c2e!important;font-size:15px!important}
+.toolbar input:focus,.toolbar select:focus,input:focus,select:focus,textarea:focus{outline:3px solid #a6d6b8;outline-offset:1px}
+.count{font-size:14px;font-weight:650;color:#50665b;margin:18px 4px}
+#photoAudit{background:#e7f1e9;border:1px solid #d3e3d7;border-radius:13px;padding:12px 16px;color:#315b45}
+.habitat-section{border:1px solid #d8e4da!important;border-radius:28px!important;overflow:hidden;background:#fff!important;box-shadow:0 14px 36px #153c240b;margin:22px 0 30px}
+.habitat-heading{padding:clamp(24px,3.5vw,42px)!important;background:linear-gradient(115deg,#e1eee2,#f0f5e9)!important}
+.habitat-heading h2{font-size:clamp(30px,4vw,42px)!important;letter-spacing:-.04em;color:#164330}
+.habitat-heading p{font-size:16px!important;line-height:1.65;color:#52695b}
+.habitat-total,.pill{background:#d9ecdf!important;color:#155a3d!important;font-weight:800!important;padding:7px 12px!important}
+.habitat-grid{padding:22px!important;gap:20px!important}
+.birdcard{border:1px solid #dce6df!important;border-radius:20px!important;overflow:hidden;box-shadow:0 5px 18px #153c240b!important;transition:transform .2s,box-shadow .2s}
+.birdcard:hover{transform:translateY(-5px);box-shadow:0 16px 32px #153c241b!important}
+.thumb{height:220px!important;background:#e7eee8!important}
+.thumb img{object-fit:cover!important;transition:transform .35s}
+.birdcard:hover .thumb img{transform:scale(1.04)}
+.cardbody{padding:19px!important}
+.cardbody h3{font-size:21px!important;line-height:1.2;color:#183b2d}
+.cardbody .sci{font-size:14px!important}
+.cardbody button,.btn{border-radius:999px!important;padding:12px 17px!important;background:#075b43!important;font-weight:800!important;box-shadow:0 5px 12px #075b4320}
+.cardbody button:hover,.btn:hover{background:#08795a!important}
+#course{max-width:1220px;margin:0 auto}
+#course .topline{padding:14px 18px;border:1px solid #d8e5db;border-radius:18px;background:#fff;box-shadow:0 8px 24px #183e2c09;margin:12px 0 18px}
+#course .progress{font-size:15px;font-weight:800;color:#315c47}
+#course .nav button{border-radius:999px;padding:12px 19px;font-size:14px;font-weight:800;border:1px solid #cddbd1;background:#f5f8f4;color:#214434}
+#course .nav button.primary{background:#075b43;color:#fff;border-color:#075b43;box-shadow:0 5px 15px #075b4333}
+#course .nav button.back{background:#fff!important;color:#075b43!important;border:1px solid #9bb9a5!important}
+#course .slide{padding:0!important;border-radius:30px!important;border:1px solid #d7e3d9!important;overflow:hidden;background:#fff!important;min-height:0!important;box-shadow:0 22px 55px #153c2414!important}
+.lesson-hero{padding:clamp(28px,5vw,58px);position:relative;overflow:hidden}
+.visual-lesson{background:linear-gradient(115deg,#0c332c 0%,#075a43 72%,#0e7657 100%);color:#fff}
+.ecology-lesson{background:linear-gradient(115deg,#1c3150 0%,#24547a 58%,#267b83 100%);color:#fff}
+.lesson-hero:after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;right:-90px;top:-130px;border:1px solid #ffffff28;box-shadow:0 0 0 32px #ffffff08,0 0 0 68px #ffffff06;pointer-events:none}
+.lesson-kicker{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:12px;font-weight:900;letter-spacing:.15em;color:#d5f1df}
+.lesson-number{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#f2cb75;color:#173b2d;font-size:15px;letter-spacing:0}
+.ecology-lesson .lesson-number{color:#213b58}
+.lesson-tag{border:1px solid #ffffff55;border-radius:999px;padding:7px 11px;font-size:10px;letter-spacing:.13em}
+.lesson-hero h2{font-size:clamp(40px,6vw,68px)!important;line-height:1!important;letter-spacing:-.055em!important;color:#fff!important;margin:22px 0 10px!important;max-width:900px}
+.lesson-hero .sub{font-size:17px;color:#dcece4!important;font-weight:600;font-style:italic}
+.lesson-hero .sub-dot{padding:0 7px;color:#f2cb75}
+.lesson-lede{font-size:clamp(16px,2vw,19px);line-height:1.6;color:#e7f4ec;max-width:760px;margin:18px 0 0}
+.lesson-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(340px,.9fr);gap:clamp(22px,3vw,40px);padding:clamp(22px,3.5vw,42px);background:#f8faf6}
+.lesson-image-column{min-width:0}
+#course .photo{min-height:480px!important;border-radius:22px!important;overflow:hidden!important;background:#e2ece4!important;box-shadow:0 12px 28px #102f2415;display:flex!important;flex-direction:column!important;justify-content:center!important}
+#course .photo img{width:100%;height:460px!important;min-height:460px!important;object-fit:cover!important;display:block}
+#course .photo>span{font-size:16px;font-weight:700;color:#3e6650;padding:45px}
+#course .photo>div{width:100%;background:#e8f0e8!important;color:#365848!important;padding:12px 15px!important;font-size:12px!important}
+#course .photo>div a{color:#075b43;font-weight:800}
+.image-caption{display:flex;justify-content:space-between;gap:8px;padding:12px 3px 0;color:#718177;font-size:11px;font-weight:850;letter-spacing:.09em}
+.lesson-content-column{display:flex;flex-direction:column;gap:15px}
+.fact-panel{padding:22px 24px;border-radius:19px;border:1px solid #dce6de;background:#fff;box-shadow:0 5px 16px #163e2b08}
+.fact-index{font-size:11px;letter-spacing:.14em;font-weight:950;color:#668274;margin-bottom:10px}
+.fact-panel h3{font-size:clamp(19px,2vw,23px)!important;line-height:1.2;color:#173f2e!important;margin:0 0 10px!important}
+.fact-panel p{font-size:clamp(16px,1.5vw,18px);line-height:1.75;color:#344c40;margin:0}
+.fact-primary{border-left:6px solid #0a8058;background:#f0f7f0}
+.fact-primary .fact-index{color:#08744e}
+.fact-secondary{border-left:6px solid #d49a37;background:#fffaf0}
+.fact-secondary .fact-index{color:#9a6a20}
+.field-tip{display:flex;gap:14px;padding:19px 21px;border-radius:18px;background:#163d32;color:#fff;box-shadow:0 8px 20px #163d3220}
+.tip-icon{flex:0 0 38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#f1ca72;color:#173d30;font-size:20px;font-weight:900}
+.field-tip strong{font-size:11px;letter-spacing:.15em;color:#f4d58e}
+.field-tip p{font-size:15px;line-height:1.65;color:#edf6ef;margin:6px 0 0}
+.links{gap:10px}
+.links a{display:inline-flex;align-items:center;border:1px solid #d2e1d6;background:#eaf3ec!important;color:#075b43!important;padding:11px 15px!important;border-radius:999px!important;font-size:13px!important;font-weight:850!important}
+.ecology-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;padding:clamp(22px,3.5vw,42px);background:#f6f8f5}
+.ecology-grid .fact-panel{min-height:190px;padding:25px 27px}
+.ecology-grid .fact-panel h3{font-size:clamp(20px,2.2vw,25px)!important}
+.habitat-panel{background:#edf5ed;border-top:5px solid #29805b}
+.food-panel{background:#fff6e6;border-top:5px solid #d99b3c}
+.nesting-panel{background:#f0eef9;border-top:5px solid #7667a7}
+.voice-panel{background:#eaf3f8;border-top:5px solid #3b83a0}
+.ecology-grid .fact-index{color:#536f60}
+.lesson-bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:0 clamp(22px,3.5vw,42px) 24px;background:#f6f8f5}
+.listening-tip{background:#183f56}
+.practice-tip{background:#244c3b}
+.lesson-resource-links{padding:0 clamp(22px,3.5vw,42px) 38px;background:#f6f8f5}
+#identify .identify-card,#quiz .quiz-panel,#journal .journal-panel{border:1px solid #d8e4db!important;border-radius:24px!important;background:#fff!important;box-shadow:0 14px 36px #153c240c!important;padding:clamp(20px,3vw,34px)!important}
+.tool-intro,.identify-intro{padding:14px 4px 20px}
+.tool-intro .eyebrow,.identify-intro .eyebrow{color:#08744e}
+.identify-grid label{font-size:15px!important;font-weight:800!important;color:#244536}
+.identify-grid select,.identify-grid input,.identify-grid textarea,textarea{border:1px solid #cbdacf!important;border-radius:13px!important;padding:13px 15px!important;background:#fbfdfb!important;color:#183c2c!important}
+#quiz .quiz-panel{background:linear-gradient(145deg,#fff,#f2f7f2)!important}
+#quizStage{font-size:17px;line-height:1.7}
+#quizStage button{border-radius:15px!important;border:1px solid #d5e2d8!important;background:#fff!important;color:#183c2c!important;padding:15px 18px!important;font-weight:750!important}
+#quizStage button:hover{background:#e8f3eb!important;border-color:#5eaa7b!important}
+#journal .journal-panel{background:linear-gradient(145deg,#fff,#f5f4ed)!important}
+#journal .journal-panel button{border-radius:999px!important}
+@media(max-width:850px){.toolbar{grid-template-columns:1fr 1fr}.toolbar input{grid-column:1/-1}.lesson-layout{grid-template-columns:1fr}.lesson-image-column{max-width:none}.lesson-content-column{display:grid;grid-template-columns:1fr 1fr}.lesson-content-column .field-tip,.lesson-content-column .links{grid-column:1/-1}}
+@media(max-width:620px){.section-tabs{position:static;width:100%;border-radius:20px;display:grid;grid-template-columns:1fr 1fr}.section-tabs button{padding:12px 8px!important}.toolbar{grid-template-columns:1fr}.toolbar input{grid-column:auto}.lesson-hero{padding:28px 22px}.lesson-hero h2{font-size:40px!important}.lesson-layout,.ecology-grid{grid-template-columns:1fr;padding:20px}.lesson-content-column{display:flex}.ecology-grid .fact-panel{min-height:0}.lesson-bottom-grid{grid-template-columns:1fr;padding:0 20px 20px}.lesson-resource-links{padding:0 20px 25px}.image-caption{font-size:10px}#course .photo,#course .photo img{min-height:280px!important;height:300px!important}.habitat-grid{grid-template-columns:1fr!important}.thumb{height:235px!important}}
+
 </style></head>
 <body>
 <header class="site-header">
@@ -511,8 +629,8 @@ function renderCatalog(){const q=$("#search").value.toLowerCase(),fam=$("#family
 function openBird(i){current=i;slideNo=0;$("#catalog").style.display="none";$("#course").classList.add("active");renderSlide();window.scrollTo(0,0);}
 function closeCourse(){$("#course").classList.remove("active");$("#catalog").style.display=activeBirdTool==="catalog"?"block":"none";$("#identify").hidden=activeBirdTool!=="identify";document.querySelectorAll("[data-section]").forEach(x=>x.classList.toggle("active",x.dataset.section===activeBirdTool));window.scrollTo(0,0);}
 function renderSlide(){const b=birds[current];$("#progress").textContent="Bird "+(current+1)+" of "+birds.length+" · Slide "+(slideNo+1)+" of 2";$("#prev").disabled=current===0&&slideNo===0;$("#next").textContent=current===birds.length-1&&slideNo===1?"Finish course":"Next →";
-if(slideNo===0){$("#slide").innerHTML='<div class="eyebrow">Slide 1 · Visual identification</div><h2>'+esc(b.name)+'</h2><div class="sub">'+esc(b.sci)+' · '+esc(b.family)+'</div><div class="layout">'+photoMarkup(b)+'<div class="facts"><h3>What to look for</h3><p>'+esc(b.look)+'</p><h3>Separating it from similar birds</h3><p>'+esc(b.compare)+'</p><div class="callout"><strong>Field method:</strong> First note the bird’s overall size and shape. Then confirm the identification with at least two independent plumage or structural clues. Treat habitat as supporting evidence, not proof.</div><div class="links"><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search='+encodeURIComponent(b.name+' '+b.sci)+'">More photographs</a><a target="_blank" rel="noopener" href="https://ebird.org/species/'+encodeURIComponent(b.sci.replaceAll(" ","_"))+'">eBird species page</a></div></div></div>';loadPhoto(b);}
-else{$("#slide").innerHTML='<div class="eyebrow">Slide 2 · Ecology, sound and behaviour</div><h2>'+esc(b.name)+'</h2><div class="sub">'+esc(b.sci)+'</div><div class="layout"><div class="facts"><h3>Habitat and where to watch</h3><p>'+esc(b.habitat)+'</p><h3>Food and feeding</h3><p>'+esc(b.food)+'</p><h3>Nesting and breeding</h3><p>'+esc(b.nest)+'</p></div><div class="facts"><h3>Voice and sound</h3><p>'+esc(b.voice)+'</p><div class="callout"><strong>Listening tip:</strong> Listen for the rhythm, pitch and repetition of the call. Try to connect a sound to a bird you can see; sound alone can be misleading when several species call together.</div><h3>Practice the identification</h3><p>Before moving on, say the bird’s two strongest visual clues aloud, then describe one behaviour or sound that would support your identification.</p><div class="links"><a target="_blank" rel="noopener" href="https://xeno-canto.org/explore?query='+encodeURIComponent(b.name)+'">Listen on Xeno-canto</a><a target="_blank" rel="noopener" href="https://search.macaulaylibrary.org/catalog?taxonCode=&q='+encodeURIComponent(b.name)+'">Macaulay Library media</a></div></div></div>';}
+if(slideNo===0){$("#slide").innerHTML='<div class="lesson-hero visual-lesson"><div class="lesson-kicker"><span class="lesson-number">01</span><span>FIELD IDENTIFICATION</span><span class="lesson-tag">LOOK CLOSELY</span></div><h2>'+esc(b.name)+'</h2><div class="sub">'+esc(b.sci)+' <span class="sub-dot">•</span> '+esc(b.family)+'</div><p class="lesson-lede">Learn the key visual clues that help you recognise this bird in the field.</p></div><div class="lesson-layout visual-layout"><div class="lesson-image-column">'+photoMarkup(b)+'<div class="image-caption"><span>SPECIES PHOTO</span><span>Observe shape · colour · details</span></div></div><div class="lesson-content-column"><section class="fact-panel fact-primary"><div class="fact-index">01 / NOTICE</div><h3>What to look for</h3><p>'+esc(b.look)+'</p></section><section class="fact-panel fact-secondary"><div class="fact-index">02 / COMPARE</div><h3>Separating it from similar birds</h3><p>'+esc(b.compare)+'</p></section><aside class="field-tip"><span class="tip-icon">✦</span><div><strong>FIELD METHOD</strong><p>First note the bird’s overall size and shape. Then confirm the identification with at least two independent plumage or structural clues. Treat habitat as supporting evidence, not proof.</p></div></aside><div class="links"><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search='+encodeURIComponent(b.name+' '+b.sci)+'">More photographs ↗</a><a target="_blank" rel="noopener" href="https://ebird.org/species/'+encodeURIComponent(b.sci.replaceAll(" ","_"))+'">eBird species page ↗</a></div></div></div>';loadPhoto(b);}
+else{$("#slide").innerHTML='<div class="lesson-hero ecology-lesson"><div class="lesson-kicker"><span class="lesson-number">02</span><span>ECOLOGY & BEHAVIOUR</span><span class="lesson-tag">LISTEN & DISCOVER</span></div><h2>'+esc(b.name)+'</h2><div class="sub">'+esc(b.sci)+'</div><p class="lesson-lede">Go beyond appearance: discover where it lives, what it eats, and how it behaves.</p></div><div class="ecology-grid"><section class="fact-panel habitat-panel"><div class="fact-index">01 / WHERE</div><h3>Habitat and where to watch</h3><p>'+esc(b.habitat)+'</p></section><section class="fact-panel food-panel"><div class="fact-index">02 / WHAT</div><h3>Food and feeding</h3><p>'+esc(b.food)+'</p></section><section class="fact-panel nesting-panel"><div class="fact-index">03 / LIFE CYCLE</div><h3>Nesting and breeding</h3><p>'+esc(b.nest)+'</p></section><section class="fact-panel voice-panel"><div class="fact-index">04 / SOUND</div><h3>Voice and sound</h3><p>'+esc(b.voice)+'</p></section></div><div class="lesson-bottom-grid"><aside class="field-tip listening-tip"><span class="tip-icon">♫</span><div><strong>LISTENING TIP</strong><p>Listen for the rhythm, pitch and repetition of the call. Try to connect a sound to a bird you can see; sound alone can be misleading when several species call together.</p></div></aside><aside class="field-tip practice-tip"><span class="tip-icon">✓</span><div><strong>CHECK YOUR LEARNING</strong><p>Before moving on, say the bird’s two strongest visual clues aloud, then describe one behaviour or sound that would support your identification.</p></div></aside></div><div class="links lesson-resource-links"><a target="_blank" rel="noopener" href="https://xeno-canto.org/explore?query='+encodeURIComponent(b.name)+'">Listen on Xeno-canto ↗</a><a target="_blank" rel="noopener" href="https://search.macaulaylibrary.org/catalog?taxonCode=&q='+encodeURIComponent(b.name)+'">Macaulay Library media ↗</a></div>';}
 }
 $("#back").onclick=closeCourse;$("#prev").onclick=()=>{if(slideNo===1)slideNo=0;else if(current>0){current--;slideNo=1;}renderSlide();window.scrollTo(0,0);};$("#next").onclick=()=>{if(slideNo===0)slideNo=1;else if(current<birds.length-1){current++;slideNo=0;}else{closeCourse();return;}renderSlide();window.scrollTo(0,0);};$("#search").addEventListener("input",renderCatalog);$("#family").addEventListener("change",renderCatalog);$("#zone").addEventListener("change",renderCatalog);
 document.querySelectorAll("[data-jump]").forEach(btn=>btn.addEventListener("click",()=>{const target=btn.dataset.jump;activeBirdTool=target;$("#catalog").style.display=target==="catalog"?"block":"none";$("#identify").hidden=target!=="identify";$("#quiz").hidden=target!=="quiz";$("#journal").hidden=target!=="journal";$("#wildlife").hidden=target!=="wildlife";document.querySelectorAll("[data-section]").forEach(x=>x.classList.toggle("active",x.dataset.section===target));window.scrollTo({top:document.querySelector(".section-tabs").offsetTop,behavior:"smooth"});}));
