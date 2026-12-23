@@ -239,15 +239,151 @@ input,select,textarea{border:1px solid #d3d9ce;border-radius:11px;background:#ff
 #catalog .habitat-grid .birdcard{display:block!important;min-width:0!important;visibility:visible!important;opacity:1!important}
 #catalog .habitat-grid .birdcard h3{font-size:18px!important;line-height:1.3!important;margin:0 0 5px!important;color:var(--ink)}
 @media(max-width:620px){#catalog .habitat-heading{padding:22px 18px!important}#catalog .habitat-grid{padding:0 12px 14px!important;grid-template-columns:1fr!important}}
+
+/* MODERN IMMERSIVE FIELD GUIDE — visual refresh */
+:root{
+ --bg:#f2f6f3;--ink:#172b25;--muted:#62746c;--green:#155b43;--green2:#247b59;
+ --line:#d9e5df;--card:#ffffff;--pale:#e6f2eb;--gold:#e5b968;
+ --shadow:0 18px 48px rgba(17,52,39,.09);
+}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,#edf4ef 0,#f5f7f3 38rem,#f5f7f3 100%);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.012em}
+.site-header{
+ min-height:440px;padding:clamp(42px,7vw,88px) max(6vw,24px) 56px;
+ display:flex;align-items:center;isolation:isolate;overflow:hidden;position:relative;
+ background:
+  radial-gradient(ellipse at 82% 18%,rgba(125,178,143,.28),transparent 32%),
+  radial-gradient(ellipse at 100% 100%,rgba(207,177,111,.18),transparent 36%),
+  linear-gradient(122deg,#102d25 0%,#174b39 52%,#23694c 100%);
+}
+.site-header:before{content:"";position:absolute;z-index:-1;inset:0;opacity:.14;background-image:radial-gradient(rgba(255,255,255,.7) .7px,transparent .7px);background-size:20px 20px;mask-image:linear-gradient(90deg,transparent,#000)}
+.header-inner{width:min(1120px,100%);position:relative;z-index:2}
+.brand-kicker{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid rgba(231,246,235,.25);border-radius:999px;background:rgba(255,255,255,.08);color:#d9ecdf;font:700 11px/1 system-ui,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+.brand-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:#e7bd73;box-shadow:0 0 0 4px rgba(231,189,115,.13)}
+.site-header h1{max-width:780px;margin:22px 0 12px;font-size:clamp(42px,7vw,76px);line-height:.99;letter-spacing:-.055em;font-weight:760;color:#fff}
+.site-header p{max-width:620px;margin:0;color:#d7e9dc;font-size:clamp(16px,2vw,19px);line-height:1.7}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-actions button{min-height:48px;padding:13px 20px;border-radius:999px;font:700 14px system-ui,sans-serif;transition:transform .2s,background .2s,box-shadow .2s}
+.hero-actions button:hover{transform:translateY(-2px);box-shadow:0 10px 24px #071b1640}
+.hero-primary{background:#e8bd73;color:#203c2e;border:1px solid #e8bd73}
+.hero-primary:hover{background:#f2ce8d}
+.hero-secondary{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(235,247,238,.38)}
+.hero-note{display:flex;align-items:center;flex-wrap:wrap;gap:13px;margin-top:28px;color:#c8dfd0;font:600 12px system-ui,sans-serif;letter-spacing:.04em}
+.hero-note i{width:4px;height:4px;background:#e8bd73}
+.hero-art{right:5%;top:50%;transform:translateY(-48%);width:min(37vw,440px);height:340px;opacity:.9}
+.hero-sun{width:230px;height:230px;right:15%;top:15px;background:#e8bd73;opacity:.16;box-shadow:0 0 0 32px rgba(232,189,115,.045),0 0 0 68px rgba(232,189,115,.025)}
+.hero-leaf{border:1px solid rgba(214,239,218,.35);background:linear-gradient(145deg,rgba(158,202,163,.24),rgba(41,111,76,.08));border-radius:100% 0 100% 0;filter:drop-shadow(0 15px 18px #071d1630)}
+.leaf-one{width:190px;height:290px;right:28%;top:42px;transform:rotate(34deg)}
+.leaf-two{width:135px;height:220px;right:3%;top:94px;transform:rotate(-22deg)}
+.hero-bird{font-size:74px;color:#f1ce91;text-shadow:0 12px 35px #071b1655;right:25%;top:35%;transform:rotate(-12deg)}
+.wrap{max-width:1240px;padding:28px clamp(16px,3vw,34px) 80px}
+.section-tabs{position:sticky;top:10px;z-index:30;width:max-content;max-width:100%;margin:-1px auto 34px;padding:8px;gap:5px;border:1px solid #dce7e0;border-radius:999px;background:rgba(255,255,255,.88);box-shadow:0 10px 30px rgba(23,58,42,.10);backdrop-filter:blur(18px)}
+.section-tabs button{padding:12px 18px;border-radius:999px;font:700 13px system-ui,sans-serif;color:#486157;transition:background .18s,color .18s,transform .18s}
+.section-tabs button:hover{background:#edf4ef;color:#174d39}
+.section-tabs button.active{background:#174f3a;color:#fff;box-shadow:0 4px 12px rgba(23,79,58,.2)}
+.section-tabs button span{opacity:.62;font-size:10px;letter-spacing:.08em}
+.welcome-row{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;padding:18px 2px 28px}
+.welcome-row h2,.catalog-heading h2,.identify-intro h2,.tool-intro h2{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.045em;color:#183c2e;margin:9px 0 10px}
+.welcome-row p{max-width:760px;color:#5e7268;line-height:1.7;font-size:15px}
+.birding-note{padding:16px 19px;margin-top:18px;border-left:3px solid #8db79a;background:linear-gradient(100deg,#e9f2e9,#f1f5ed);border-radius:0 14px 14px 0}
+.welcome-stats{min-width:150px;padding:18px 24px;border-left:1px solid #d3e0d8}
+.welcome-stats strong{display:block;font-size:54px;line-height:1;color:#1e6749;letter-spacing:-.06em}
+.welcome-stats span{display:block;margin-top:7px;color:#61776b;font:650 12px system-ui,sans-serif}
+.starter-panel{position:relative;overflow:hidden;grid-template-columns:minmax(230px,.85fr) minmax(0,1.15fr);padding:clamp(22px,3vw,34px);margin:8px 0 48px;border:1px solid #d5e5d9;border-radius:24px;background:radial-gradient(circle at 100% 0,#d5ead9 0,transparent 38%),linear-gradient(120deg,#e5f1e7,#f5f4e9);box-shadow:0 12px 34px #244e3510}
+.starter-label{font:800 10px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#4d795b}
+.starter-copy h3{font-size:clamp(22px,3vw,29px);letter-spacing:-.035em;color:#214a35;margin:9px 0}
+.starter-copy p{color:#5d7263;line-height:1.6}
+.starter-actions{display:flex;flex-wrap:wrap;gap:9px;justify-content:flex-end}
+.starter-actions button{border:1px solid #d0e0d1;background:rgba(255,255,255,.78);color:#315b40;border-radius:999px;padding:12px 15px;box-shadow:0 4px 12px #264d3510;transition:transform .18s,background .18s}
+.starter-actions button:hover{transform:translateY(-2px);background:white}
+.catalog-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:0 0 16px}
+.catalog-heading p{max-width:420px;color:#65776d;font-size:14px;line-height:1.6}
+.toolbar{display:grid;grid-template-columns:minmax(0,1fr) 190px 240px;gap:10px;padding:12px;margin:0 0 15px;border:1px solid #dce7e0;border-radius:17px;background:rgba(255,255,255,.72);box-shadow:0 8px 24px #183e2c08}
+input,select,textarea{min-height:46px;padding:12px 14px;border:1px solid #d7e3db;border-radius:12px;background:#fff;color:#243c30;font-size:14px;outline:none;transition:border .18s,box-shadow .18s}
+input:focus,select:focus,textarea:focus{border-color:#5b9b75;box-shadow:0 0 0 3px rgba(91,155,117,.14)}
+.count{color:#718178;font:600 12px system-ui,sans-serif;margin:12px 4px}
+#photoAudit{padding:10px 13px;border-radius:10px;background:#edf4ef}
+#catalog #grid.grid{gap:30px!important}
+#catalog .habitat-section{border-radius:24px!important;border:1px solid #dce7df!important;background:#fff!important;box-shadow:0 12px 34px rgba(24,60,43,.055);overflow:hidden}
+#catalog .habitat-heading{padding:30px 32px!important;min-height:0!important}
+#catalog .habitat-heading h2{font-size:clamp(27px,3vw,36px)!important;letter-spacing:-.04em!important}
+#catalog .habitat-heading p{max-width:760px;font-size:14px!important}
+#catalog .habitat-grid{padding:0 22px 24px!important;gap:18px!important;grid-template-columns:repeat(auto-fill,minmax(min(255px,100%),1fr))!important}
+.birdcard{border:1px solid #e1eae4!important;border-radius:19px!important;overflow:hidden;background:#fff!important;box-shadow:0 5px 18px rgba(23,55,40,.055)!important;transition:transform .22s,box-shadow .22s,border-color .22s!important}
+.birdcard:hover{transform:translateY(-5px);border-color:#b9d2c1!important;box-shadow:0 18px 36px rgba(23,65,44,.13)!important}
+.thumb{height:225px!important;background:linear-gradient(135deg,#e6efe8,#f1f4e9)!important;position:relative}
+.thumb:after{content:"";position:absolute;inset:auto 0 0;height:35%;background:linear-gradient(transparent,rgba(17,42,29,.12));pointer-events:none}
+.thumb img{transition:transform .5s}
+.birdcard:hover .thumb img{transform:scale(1.045)}
+.cardbody{padding:18px 19px 20px!important}
+.cardbody h3{font-size:19px!important;letter-spacing:-.025em;color:#203c2e!important}
+.cardbody .sci{font-size:12px;color:#78887e}
+.cardbody .pill{margin:12px 0 14px;background:#edf4ed;color:#467052}
+.cardbody button,.btn{min-height:42px;padding:11px 17px;background:#1d6849;border-radius:999px;font:700 13px system-ui,sans-serif;transition:transform .18s,background .18s}
+.cardbody button:hover,.btn:hover{background:#124d36;transform:translateY(-1px)}
+#identify,#quiz,#journal,#wildlife{border-radius:28px!important;box-shadow:0 14px 40px rgba(23,58,42,.07)}
+#identify{background:radial-gradient(ellipse at 100% 0,#d9ebdc 0,transparent 34%),linear-gradient(145deg,#edf5ef,#f8faf6)!important;border-color:#d8e7dc!important}
+#identify .identify-card,#quiz .quiz-panel,#journal .journal-panel,#wildlife .wildlife-panel{border-radius:22px!important;box-shadow:0 12px 32px rgba(25,61,43,.07)!important}
+#identify .identify-grid label{font-size:14px;line-height:1.5}
+#identify .identify-grid select{min-height:48px}
+#quiz{background:radial-gradient(ellipse at 90% 0,#346b52 0,transparent 38%),linear-gradient(135deg,#142f29,#1c4937)!important}
+#quiz .quiz-panel{padding:clamp(20px,3vw,34px)!important}
+#quiz .quiz-question{font-size:clamp(22px,3vw,29px);font-weight:700;letter-spacing:-.025em}
+#quiz .quiz-options button{padding:16px 18px;border-radius:15px;min-height:60px}
+#journal{background:linear-gradient(135deg,#f1eadb,#e8e3d2)!important}
+#journal .journal-panel{padding:clamp(20px,3vw,34px)!important}
+#wildlife{background:radial-gradient(ellipse at 100% 0,#bde0d2 0,transparent 38%),linear-gradient(145deg,#e4f2ec,#f0f7f3)!important}
+#course{max-width:1120px;margin:0 auto}
+#course .topline{padding:14px 18px;border:1px solid #dce8df;border-radius:18px;background:#fff;box-shadow:0 8px 24px #183e2c09}
+#course .progress{font:700 13px system-ui,sans-serif;color:#496858}
+#course .slide{padding:clamp(22px,4vw,46px);border-radius:26px;border:1px solid #dce7df;box-shadow:0 18px 48px rgba(23,58,42,.08);background:linear-gradient(145deg,#fff,#fbfdf9);min-height:540px}
+#course .slide h2{font-size:clamp(32px,4.5vw,48px);letter-spacing:-.045em;color:#193f2e}
+#course .eyebrow{color:#3d8059}
+#course .layout{gap:clamp(20px,3vw,36px)}
+#course .photo{border-radius:20px;background:linear-gradient(145deg,#e7f0e9,#f2f5eb);min-height:360px}
+#course .photo img{min-height:360px;object-fit:cover}
+#course .facts{font-size:15px;line-height:1.75;color:#334b3d}
+#course .facts h3{font-size:17px;color:#1d6849}
+#course .callout{border-radius:14px;background:#edf5ec;border-left:4px solid #5d9b70}
+#course .nav button{border-radius:999px;padding:11px 17px;font:700 13px system-ui,sans-serif}
+#course .nav button.primary{background:#1d6849}
+@media(max-width:760px){
+ .site-header{min-height:420px;padding:42px 22px 40px}
+ .hero-art{right:-18%;width:66%;opacity:.35}
+ .site-header h1{max-width:520px;font-size:clamp(40px,11vw,60px)}
+ .section-tabs{position:static;width:100%;justify-content:center;flex-wrap:wrap;border-radius:18px;margin:0 0 24px}
+ .section-tabs button{padding:10px 12px}
+ .welcome-row{align-items:flex-start;flex-direction:column}
+ .welcome-stats{border-left:0;padding:0}
+ .welcome-stats strong{font-size:42px}
+ .starter-panel{grid-template-columns:1fr!important}
+ .starter-actions{justify-content:flex-start}
+ .catalog-heading{align-items:flex-start;flex-direction:column;gap:4px}
+ .toolbar{grid-template-columns:1fr}
+ #catalog .habitat-heading{padding:23px 20px!important}
+ #catalog .habitat-grid{padding:0 13px 16px!important;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr))!important}
+ #course .layout{grid-template-columns:1fr}
+ #course .photo,#course .photo img{min-height:260px}
+ #course .slide{min-height:0}
+}
+@media(max-width:480px){
+ .hero-note{gap:8px;font-size:11px}
+ .hero-actions button{width:100%}
+ #catalog .habitat-grid{grid-template-columns:1fr!important}
+ .thumb{height:215px!important}
+ #course .topline{align-items:flex-start;flex-direction:column}
+ #course .nav{width:100%;flex-wrap:wrap}
+}
+
 </style></head>
 <body>
 <header class="site-header">
  <div class="header-inner">
   <div class="brand-kicker">LG Lake Dew · Lakeside bird field guide</div>
   <h1>Birds of LG Lake Dew</h1>
-  <p>Slow down, look closer, and discover the birds around you. A friendly field guide for learning to recognise 88 species by sight, sound and behaviour.</p>
+  <p>Slow down, look closer, and discover the birds around you. A visual field guide to discovering 98 birds by sight, sound and behaviour.</p>
   <div class="hero-actions"><button class="hero-primary" type="button" data-jump="catalog">Explore the birds <span aria-hidden="true">→</span></button><button class="hero-secondary" type="button" data-jump="identify">I spotted a bird</button></div>
-  <div class="hero-note"><span>88 species</span><i></i><span>168 learning slides</span><i></i><span>Made for curious beginners</span></div>
+  <div class="hero-note"><span>98 species</span><i></i><span>196 learning slides</span><i></i><span>Made for curious beginners</span></div>
  </div>
  <div class="hero-art" aria-hidden="true"><div class="hero-sun"></div><div class="hero-leaf leaf-one"></div><div class="hero-leaf leaf-two"></div><div class="hero-bird">✦</div></div>
 </header>
@@ -259,7 +395,7 @@ input,select,textarea{border:1px solid #d3d9ce;border-radius:11px;background:#ff
 <div class="starter-panel"><div class="starter-copy"><span class="starter-label">A gentle first step</span><h3>New to birdwatching?</h3><p>Begin with birds that have familiar names and useful visual clues. You don't need to learn everything at once.</p></div><div class="starter-actions"><button type="button" data-starter="Common Myna">Start with the Common Myna</button><button type="button" data-starter="Red-whiskered Bulbul">Meet a bulbul</button><button type="button" data-starter="Purple-rumped Sunbird">Find a tiny sunbird</button></div></div>
 <div class="catalog-heading"><div><div class="eyebrow">The species collection</div><h2>Explore all 98 birds</h2></div><p>Search by common name or scientific name, or narrow the list by family.</p></div>
 <div class="toolbar"><input id="search" type="search" placeholder="Search common or scientific name…"><select id="family"><option value="">All families</option></select><select id="zone"><option value="">All five habitats</option><option value="Bushes of LG Lake Dew">Bushes of LG Lake Dew</option><option value="Skies of LG Lake Dew">Skies of LG Lake Dew · flying overhead</option><option value="Trees of LG Lake Dew">Trees of LG Lake Dew</option><option value="Grasslands &amp; Open Ground">Grasslands &amp; Open Ground</option><option value="Wetlands &amp; Lake Edge">Wetlands &amp; Lake Edge</option></select></div>
-<div class="count" id="count"></div><div class="count" id="photoAudit">Checking species-photo matches for all 88 birds…</div><div class="grid" id="grid"></div>
+<div class="count" id="count"></div><div class="count" id="photoAudit">Checking species-photo matches for all 98 birds…</div><div class="grid" id="grid"></div>
 </section>
 <section id="identify" class="identify-section" hidden>
 <div class="identify-intro"><div class="eyebrow">Beginner-friendly field guide</div><h2>Let’s identify your bird</h2><p>You do not need to know bird families or scientific names. Just choose what you remember seeing. It is completely fine to leave a question as “Not sure”.</p></div>
@@ -282,8 +418,8 @@ input,select,textarea{border:1px solid #d3d9ce;border-radius:11px;background:#ff
 </section>
 
 <section id="quiz" class="identify-section" hidden>
- <div class="tool-intro"><div class="eyebrow">Knowledge check</div><h2>Practice Quiz</h2><p>Test yourself on the 88 birds in this LG Lake Dew course. Each question is based on the species descriptions in the catalogue. Read the explanation after answering.</p></div>
- <div class="quiz-panel" id="quizPanel"><div class="tool-row"><label for="quizLength">Questions per round</label><select id="quizLength"><option value="10">10 questions</option><option value="20">20 questions</option><option value="84">All 88 species</option></select><button class="btn" id="quizStart" type="button">Start quiz</button></div><p class="muted">Questions are shuffled. A species will not repeat within one round until the selected round length exceeds the checklist.</p><div id="quizStage" aria-live="polite"><p>Start a round when you're ready.</p></div></div>
+ <div class="tool-intro"><div class="eyebrow">Knowledge check</div><h2>Practice Quiz</h2><p>Test yourself on the 98 birds in this LG Lake Dew course. Each question is based on the species descriptions in the catalogue. Read the explanation after answering.</p></div>
+ <div class="quiz-panel" id="quizPanel"><div class="tool-row"><label for="quizLength">Questions per round</label><select id="quizLength"><option value="10">10 questions</option><option value="20">20 questions</option><option value="98">All 98 species</option></select><button class="btn" id="quizStart" type="button">Start quiz</button></div><p class="muted">Questions are shuffled. A species will not repeat within one round until the selected round length exceeds the checklist.</p><div id="quizStage" aria-live="polite"><p>Start a round when you're ready.</p></div></div>
 </section>
 <section id="journal" class="identify-section" hidden>
  <div class="tool-intro"><div class="eyebrow">Personal field notes</div><h2>My Sightings Journal</h2><p>Record birds you observe around the LG Lake Dew campus or elsewhere. Entries are saved only in this browser on this device; they are not uploaded or shared.</p></div>
@@ -302,7 +438,7 @@ input,select,textarea{border:1px solid #d3d9ce;border-radius:11px;background:#ff
 
 
 <section id="course" class="course">
-<div class="topline"><div class="progress" id="progress">Bird 1 of 84 · Slide 1 of 2</div><div class="nav"><button id="back" class="back">← All birds</button><button id="prev">← Previous</button><button id="next" class="primary">Next →</button></div></div>
+<div class="topline"><div class="progress" id="progress">Bird 1 of 98 · Slide 1 of 2</div><div class="nav"><button id="back" class="back">← All birds</button><button id="prev">← Previous</button><button id="next" class="primary">Next →</button></div></div>
 <article class="slide" id="slide" aria-live="polite"></article>
 </section>
 </main>
