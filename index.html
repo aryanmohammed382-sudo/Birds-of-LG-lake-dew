@@ -228,6 +228,17 @@ input,select,textarea{border:1px solid #d3d9ce;border-radius:11px;background:#ff
 .habitat-section.habitat-2{background:#f5f5ec;border-color:#dfe0c9}.habitat-2 .habitat-heading{background:linear-gradient(110deg,#e8e8d2,#f4f1df);border-color:#d9dbc3}.habitat-2 .habitat-heading h2{color:#4d5630}.habitat-2 .habitat-kicker{color:#777d4c}.habitat-2 .habitat-total{background:#e1e3c9;color:#59633a}
 .habitat-section.habitat-3{background:#f8f3e9;border-color:#e7dac0}.habitat-3 .habitat-heading{background:linear-gradient(110deg,#f0e2c7,#f7f0df);border-color:#e4d4b7}.habitat-3 .habitat-heading h2{color:#70502b}.habitat-3 .habitat-kicker{color:#947447}.habitat-3 .habitat-total{background:#ebdcc0;color:#78572e}
 .habitat-section.habitat-4{background:#edf5f2;border-color:#cfe1d9}.habitat-4 .habitat-heading{background:linear-gradient(110deg,#d4e9df,#eaf3ed);border-color:#c7ddd1}.habitat-4 .habitat-heading h2{color:#20564a}.habitat-4 .habitat-kicker{color:#4c8474}.habitat-4 .habitat-total{background:#cce5d9;color:#286453}@media(max-width:600px){.habitat-heading{padding:20px 17px}.habitat-grid{padding:0 12px;grid-template-columns:1fr}.habitat-section{border-radius:16px}}
+
+/* Strong, reliable visibility for all five habitat chapters */
+#catalog #grid.grid{display:flex!important;flex-direction:column!important;gap:26px!important;width:100%}
+#catalog .habitat-section{display:block!important;width:100%;visibility:visible!important;opacity:1!important;min-height:120px;margin:0 0 12px!important;clear:both}
+#catalog .habitat-heading{display:block!important;position:relative!important;min-height:120px!important;padding:28px 30px!important}
+#catalog .habitat-heading h2{display:block!important;font-size:clamp(26px,3vw,36px)!important;line-height:1.2!important;margin:0 0 9px!important}
+#catalog .habitat-heading p{display:block!important;font-size:15px!important;line-height:1.55!important}
+#catalog .habitat-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(245px,100%),1fr))!important;gap:16px!important;padding:0 20px 20px!important}
+#catalog .habitat-grid .birdcard{display:block!important;min-width:0!important;visibility:visible!important;opacity:1!important}
+#catalog .habitat-grid .birdcard h3{font-size:18px!important;line-height:1.3!important;margin:0 0 5px!important;color:var(--ink)}
+@media(max-width:620px){#catalog .habitat-heading{padding:22px 18px!important}#catalog .habitat-grid{padding:0 12px 14px!important;grid-template-columns:1fr!important}}
 </style></head>
 <body>
 <header class="site-header">
@@ -247,7 +258,7 @@ input,select,textarea{border:1px solid #d3d9ce;border-radius:11px;background:#ff
 <p class="birding-note">Birding at LG Lake Dew begins with being observant and curious. Take a moment to listen carefully for calls, look up into the skies, and scan trees and bushes for movement. Notice colours, shapes and behaviour without disturbing wildlife. Every quiet observation can reveal something new and make each walk around the lake an opportunity to discover nature.</p></div><div class="welcome-stats"><strong>85</strong><span>species to discover</span></div></div>
 <div class="starter-panel"><div class="starter-copy"><span class="starter-label">A gentle first step</span><h3>New to birdwatching?</h3><p>Begin with birds that have familiar names and useful visual clues. You don't need to learn everything at once.</p></div><div class="starter-actions"><button type="button" data-starter="Common Myna">Start with the Common Myna</button><button type="button" data-starter="Red-whiskered Bulbul">Meet a bulbul</button><button type="button" data-starter="Purple-rumped Sunbird">Find a tiny sunbird</button></div></div>
 <div class="catalog-heading"><div><div class="eyebrow">The species collection</div><h2>Explore all 84 birds</h2></div><p>Search by common name or scientific name, or narrow the list by family.</p></div>
-<div class="toolbar"><input id="search" type="search" placeholder="Search common or scientific name…"><select id="family"><option value="">All families</option></select><select id="zone"><option value="">All LG Lake Dew habitats</option><option value="Bushes of LG Lake Dew">Bushes of LG Lake Dew</option><option value="Skies of LG Lake Dew">Skies of LG Lake Dew · flying overhead</option><option value="Trees of LG Lake Dew">Trees of LG Lake Dew</option><option value="General">General · everywhere / open ground</option></select></div>
+<div class="toolbar"><input id="search" type="search" placeholder="Search common or scientific name…"><select id="family"><option value="">All families</option></select><select id="zone"><option value="">All five habitats</option><option value="Bushes of LG Lake Dew">Bushes of LG Lake Dew</option><option value="Skies of LG Lake Dew">Skies of LG Lake Dew · flying overhead</option><option value="Trees of LG Lake Dew">Trees of LG Lake Dew</option><option value="Grasslands &amp; Open Ground">Grasslands &amp; Open Ground</option><option value="Wetlands &amp; Lake Edge">Wetlands &amp; Lake Edge</option></select></div>
 <div class="count" id="count"></div><div class="count" id="photoAudit">Checking species-photo matches for all 84 birds…</div><div class="grid" id="grid"></div>
 </section>
 <section id="identify" class="identify-section" hidden>
